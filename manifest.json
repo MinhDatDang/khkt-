@@ -1,0 +1,10 @@
+{
+  "name": "Hệ thống Dự báo Thiên tai Ứng dụng AI",
+  "short_name": "SafeRoute AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f8ff",
+  "theme_color": "#003366",
+  "orientation": "portrait"
+}
